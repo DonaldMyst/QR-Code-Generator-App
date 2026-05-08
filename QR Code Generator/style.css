@@ -1,0 +1,137 @@
+*{margin: 0;
+padding:0;
+font-family: 'Poppins', sans-serif;
+box-sizing: border-box;
+}
+
+body{
+    background-color: #e0e5ec;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    gap: 20px;
+}
+
+h1{
+    font-size: 30px;
+    border-radius: 12px;
+    margin: 0;
+    text-align: center;
+    background-color: #e0e5ec;
+    color: #333;
+    letter-spacing: 1px;
+    box-shadow: 5px 5px 10px #a3b1c6, -5px -5px 10px #ffffff;
+}
+
+.container{
+    width: 400px;
+    padding: 30px 35px;
+    background-color: #e0e5ec;
+    border-radius: 15px;
+    box-shadow: 10px 10px 20px #a3b1c6, -10px -10px 20px #ffffff;
+    text-align: center;
+}
+
+.container p{
+    font-weight: 600;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.container input{
+    width: 100%;
+    height: 50px;
+    border: 1px solid #494eea;
+    outline: 0;
+    padding: 10px;
+    margin: 10px 0 20px;
+    border-radius: 5px;
+}
+
+.container input:focus{
+    border-color: #373bd1;
+    box-shadow: 0 0 5px rgba(73, 78, 234, 0.5);
+}
+
+.container button{
+    width: 100%;
+    height: 50px;
+    border: 0;
+    background-color: #e0e5ec;;
+    color: #333;
+    outline: 0;
+    margin: 20px 0;
+    border-radius: 5px;
+    box-shadow: 5px 5px 10px #a3b1c6, -5px -5px 10px #ffffff;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.container button:hover{
+    box-shadow: inset 5px 10px #a3b1c6, inset -5px -5px 10px #ffffff;
+}
+
+#imgBox{
+    width: 150px;
+    border-radius: 5px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 1s;
+}
+
+#imgBox img{
+    width: 100%;
+    padding: 10px;
+}
+
+#imgBox.show-img{
+    max-height: 150px;
+    margin: 10px auto;
+    border: 1px solid #d1d1d1;
+}
+
+#size{
+    width: 100%;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px solid #494eea;
+    padding: 0 10px;
+    margin: 10px 0 10px;
+    font-size: 14px;
+    background-color: #f9f9f9;
+    cursor: pointer;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+#size:hover{
+    border-color: #373bd1;
+}
+
+#size:focus{
+    border-color: #373bd1;
+    box-shadow: 0 0 5px rgba(73, 78, 234, 0.5);
+}
+
+.error{
+    animation: shake 0.1s linear 10;
+}
+@keyframes shake {
+    0%{
+        transform: translateX(0);
+    }
+    25%{
+        transform: translateX(-2px);
+    }
+    50%{
+        transform: translateX(0);
+    }
+    75%{
+        transform: translateX(2px);
+    }
+    100%{
+        transform: translateX(0);
+    }
+}
